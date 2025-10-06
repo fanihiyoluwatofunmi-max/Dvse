@@ -1,0 +1,5 @@
+{
+  "name": "Roblox UI Clone",
+  "description": "A web application that replicates the user interface and visual aesthetics of the Roblox platform, featuring a familiar layout with a sidebar, header, and a grid of game cards.",
+  "requestFramePermissions": []
+}
